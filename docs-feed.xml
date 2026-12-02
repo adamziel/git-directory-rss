@@ -1,7 +1,106 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Git commits under packages/docs/site/docs</title>
-<updated>2026-12-01T14:10:39.070Z</updated>
+<updated>2026-12-02T20:00:39.782Z</updated>
+<entry>
+<id>ee18aa1661858d3d256fd1ca3b3b2976d8eb46bb</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/ee18aa1661858d3d256fd1ca3b3b2976d8eb46bb" rel="alternate" type="text/html"/>
+<updated>2026-12-02T19:38:18.000Z</updated>
+<title>[i18n] Translate the remote.html vs index.html page into Hindi (#4835)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/ee18aa1661858d3d256fd1ca3b3b2976d8eb46bb#diff-cd384056f1702c2e9e3d6aab22fd4f104ff524b098d6735811075db754c634da&quot;&gt;developers/06-apis/javascript-api/02-index-html-vs-remote-html.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/ee18aa1661858d3d256fd1ca3b3b2976d8eb46bb&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>d66630687dcbf4f5f40c460d9762a1a7daa95c79</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/d66630687dcbf4f5f40c460d9762a1a7daa95c79" rel="alternate" type="text/html"/>
+<updated>2026-12-02T19:37:43.000Z</updated>
+<title>[i18n] Translate the APIs overview page into Hindi (#4828)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/d66630687dcbf4f5f40c460d9762a1a7daa95c79#diff-f03be93b146dbb91e11ad31990acdcbf5835924e196ddfee4176c60cbaf05525&quot;&gt;developers/06-apis/01-index.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/d66630687dcbf4f5f40c460d9762a1a7daa95c79&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>fa34c5c4ee893b1b05da4806c858715ddf78d5eb</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/fa34c5c4ee893b1b05da4806c858715ddf78d5eb" rel="alternate" type="text/html"/>
+<updated>2026-12-02T18:21:20.000Z</updated>
+<title>Docs: Add Playground videos by Fellyph Cintra and Wes Theron (#4822)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/fa34c5c4ee893b1b05da4806c858715ddf78d5eb#diff-00ca4eb07a353768acfbd9cd1dc65c80b0c6b5cf696689080d2626dde96b5579&quot;&gt;main/resources.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/fa34c5c4ee893b1b05da4806c858715ddf78d5eb&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>c068747cb9be5e7e3f303218a82c58fe98b66da2</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/c068747cb9be5e7e3f303218a82c58fe98b66da2" rel="alternate" type="text/html"/>
+<updated>2026-12-02T17:10:25.000Z</updated>
+<title>[Docs] Update the C API section of the Compiling PHP page (#4824)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/c068747cb9be5e7e3f303218a82c58fe98b66da2#diff-9574f506f748ff986f34074267a14525519281b876013abc1d5d416f8f2b9f93&quot;&gt;developers/23-architecture/03-wasm-php-compiling.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/c068747cb9be5e7e3f303218a82c58fe98b66da2&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>9ad33023c6e2d6d4c131a359314cd934d8152884</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/9ad33023c6e2d6d4c131a359314cd934d8152884" rel="alternate" type="text/html"/>
+<updated>2026-12-02T16:18:36.000Z</updated>
+<title>[i18n] Translate the Playground CLI page into Hindi (#4787)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/9ad33023c6e2d6d4c131a359314cd934d8152884#diff-abc62fbbcc42cc9e9d9a3ab207577740321f0623caeb11a906e25bdd7db05841&quot;&gt;developers/05-local-development/04-wp-playground-cli.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/9ad33023c6e2d6d4c131a359314cd934d8152884&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>c20ef091d90a8d54e87b484eb7bf0c984c586097</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/c20ef091d90a8d54e87b484eb7bf0c984c586097" rel="alternate" type="text/html"/>
+<updated>2026-12-02T16:04:56.000Z</updated>
+<title>[Docs] Document the standalone Playground self-hosting artifact (#4638)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/c20ef091d90a8d54e87b484eb7bf0c984c586097#diff-722c8a8a983d94d05fa36a6884b1e41fa618dc64cb3aa0003b8a428b9ff7d930&quot;&gt;developers/23-architecture/18-host-your-own-playground.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/c20ef091d90a8d54e87b484eb7bf0c984c586097&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>6752b91d41bf959afd7b05453b291755346d6751</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/6752b91d41bf959afd7b05453b291755346d6751" rel="alternate" type="text/html"/>
+<updated>2026-12-02T08:53:03.000Z</updated>
+<title>[Docs] Fix Xdebug tracing and profiling examples (#4804)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/6752b91d41bf959afd7b05453b291755346d6751#diff-f39cb033d0fc0a592f3bc91a0cabbf1d8aa9234eb5e75402bbd9eb49089555e5&quot;&gt;developers/07-xdebug/03-trace-and-profile.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/6752b91d41bf959afd7b05453b291755346d6751&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>b43946091a5d2917e27693c816eb4deecb1ea9a3</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/b43946091a5d2917e27693c816eb4deecb1ea9a3" rel="alternate" type="text/html"/>
+<updated>2026-12-02T08:51:05.000Z</updated>
+<title>[i18n] Translate the Architecture PHP filesystem page into Hindi (#4818)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/b43946091a5d2917e27693c816eb4deecb1ea9a3#diff-97c832696a6a6b87587629a4879cf406a3090b58be3c984970643171f87b488c&quot;&gt;developers/23-architecture/05-wasm-php-filesystem.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/b43946091a5d2917e27693c816eb4deecb1ea9a3&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>3e89895e9fc619c06674d1c61a2a49073cda0253</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/3e89895e9fc619c06674d1c61a2a49073cda0253" rel="alternate" type="text/html"/>
+<updated>2026-12-01T17:17:33.000Z</updated>
+<title>[i18n] Translate the Architecture PHP.js JavaScript module page into Hindi (#4805)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/3e89895e9fc619c06674d1c61a2a49073cda0253#diff-d70b94dd4f498142b636028233023bb08a7ccbdb8dc75f39db9f0335469907f2&quot;&gt;developers/23-architecture/04-wasm-php-javascript-module.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/3e89895e9fc619c06674d1c61a2a49073cda0253&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>75d3bf1e43a1bf56c694083ce7852b9f5c8ce56a</id>
 <link href="https://github.com/wordpress/wordpress-playground/commit/75d3bf1e43a1bf56c694083ce7852b9f5c8ce56a" rel="alternate" type="text/html"/>
@@ -381,44 +480,11 @@
 &lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/901f30959e2bc09b5a2812f73c0a93e85bd11049&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-<id>b6b21a865f8b84d373cc7279ce26126b35b7d85c</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/b6b21a865f8b84d373cc7279ce26126b35b7d85c" rel="alternate" type="text/html"/>
-<updated>2026-11-24T08:16:43.000Z</updated>
-<title>[Docs] Updating limitations page about CLI updates (#3464)</title>
-<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/b6b21a865f8b84d373cc7279ce26126b35b7d85c#diff-d4658ce696fbb1d7289383171973f2c9cc60804d622b65ef46fd6f8975e2a6be&quot;&gt;developers/24-limitations/01-index.md&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/b6b21a865f8b84d373cc7279ce26126b35b7d85c&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>478a4e702cdbbb116036136b991d4caf628d25e7</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/478a4e702cdbbb116036136b991d4caf628d25e7" rel="alternate" type="text/html"/>
-<updated>2026-11-23T14:33:43.000Z</updated>
-<title>[Docs] Fix the tracking template and typos in the translations guide (#4719)</title>
-<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/478a4e702cdbbb116036136b991d4caf628d25e7#diff-81889768112f8bf511416d29222a6642aa6ecd345345bb7e7df23743a3fa3b39&quot;&gt;main/contributing/translations.md&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/478a4e702cdbbb116036136b991d4caf628d25e7&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>b92c27a0d656f01132e60d583cc85711b5fb2f20</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/b92c27a0d656f01132e60d583cc85711b5fb2f20" rel="alternate" type="text/html"/>
-<updated>2026-11-23T10:02:11.000Z</updated>
-<title>[Docs] Fix Mount data examples (#4634)</title>
-<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/b92c27a0d656f01132e60d583cc85711b5fb2f20#diff-3476b2a2baad6df3207b0f6e40689a96be5d315c9beec5e74de731dadd5f71bf&quot;&gt;developers/06-apis/javascript-api/06-mount-data.md&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/b92c27a0d656f01132e60d583cc85711b5fb2f20&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>d8fce746d38e168e6929b1289940339403293679</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/d8fce746d38e168e6929b1289940339403293679" rel="alternate" type="text/html"/>
-<updated>2026-11-23T09:29:54.000Z</updated>
-<title>v3.1.66</title>
+<id>fb7feec8a0d4e6438518010c80f0d9c094b34213</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/fb7feec8a0d4e6438518010c80f0d9c094b34213" rel="alternate" type="text/html"/>
+<updated>2026-11-24T08:41:07.000Z</updated>
+<title>[i18n] Add Bengali translation for developers/23-architecture/05-wasm-php-filesystem.md (#4717)</title>
 <content type="html">&lt;p&gt;&lt;em&gt;Changed files not available - parent commit outside fetch depth&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/d8fce746d38e168e6929b1289940339403293679&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/fb7feec8a0d4e6438518010c80f0d9c094b34213&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
