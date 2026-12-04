@@ -1,7 +1,31 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Git commits under packages/docs/site/docs</title>
-<updated>2026-12-03T23:40:32.696Z</updated>
+<updated>2026-12-04T12:54:01.093Z</updated>
+<entry>
+<id>15165f66a90c7ff5e6b2f71c579fcb0472239e93</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/15165f66a90c7ff5e6b2f71c579fcb0472239e93" rel="alternate" type="text/html"/>
+<updated>2026-12-04T12:19:48.000Z</updated>
+<title>[i18n] Translate the Architecture Service Workers page into Hindi (#4856)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/15165f66a90c7ff5e6b2f71c579fcb0472239e93#diff-5f509c723859a29e295f7f3316250b8bc7776e94fc931ee34df92e3315c441d5&quot;&gt;developers/23-architecture/12-browser-service-workers.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/15165f66a90c7ff5e6b2f71c579fcb0472239e93&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>4e07c29def199bdd51f64b62a5a0a6e7f288d7e6</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/4e07c29def199bdd51f64b62a5a0a6e7f288d7e6" rel="alternate" type="text/html"/>
+<updated>2026-12-04T09:53:53.000Z</updated>
+<title>[Docs] Document Playground website translations (#4851)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4e07c29def199bdd51f64b62a5a0a6e7f288d7e6#diff-a2e0b128c9dea95750f010dd5a1cfe81a35b8cf11ede0632a61e955c651c51a2&quot;&gt;developers/06-apis/query-api/01-index.md&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4e07c29def199bdd51f64b62a5a0a6e7f288d7e6#diff-81889768112f8bf511416d29222a6642aa6ecd345345bb7e7df23743a3fa3b39&quot;&gt;main/contributing/translations.md&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4e07c29def199bdd51f64b62a5a0a6e7f288d7e6#diff-92c91e319684995a62dd6d6f78e180ae9430e96c48f124f21a0e2637cdaf4440&quot;&gt;main/web-instance.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4e07c29def199bdd51f64b62a5a0a6e7f288d7e6&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>a0d9ae2cd2f5ea3ba513598c54f59a7eaba08aac</id>
 <link href="https://github.com/wordpress/wordpress-playground/commit/a0d9ae2cd2f5ea3ba513598c54f59a7eaba08aac" rel="alternate" type="text/html"/>
@@ -468,34 +492,11 @@
 &lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/a8e80dffa548d7ebe151867dbe3ecc7bd29d6b73&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-<id>c35dd6401105b621ef4dac49c0cd00cc32043da9</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/c35dd6401105b621ef4dac49c0cd00cc32043da9" rel="alternate" type="text/html"/>
-<updated>2026-11-25T07:06:29.000Z</updated>
-<title>[Docs] Fix the Symfony snippet example and handbook screenshot links (#4686)</title>
-<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/c35dd6401105b621ef4dac49c0cd00cc32043da9#diff-8b5d9e507348d6c821eabf0e2cf8ec9471712325532e0801362972190f9fe6cb&quot;&gt;main/contributing/github-ui.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/c35dd6401105b621ef4dac49c0cd00cc32043da9#diff-de7848e82baca823302df7fec8d5a19c22f018ac361b5981f1f33a788a1ce8fe&quot;&gt;main/guides/php-frameworks.md&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/c35dd6401105b621ef4dac49c0cd00cc32043da9&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>6b2a5c99cf7758901051888d3ecf737edaab8a17</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/6b2a5c99cf7758901051888d3ecf737edaab8a17" rel="alternate" type="text/html"/>
-<updated>2026-11-24T15:47:01.000Z</updated>
-<title>[Docs] Fix the type and teardown in the Playwright E2E guide examples (#4735)</title>
-<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/6b2a5c99cf7758901051888d3ecf737edaab8a17#diff-81adeb5aa35b4e0c2545d64f9a6b1376d0df55d4af2747d64d7a051198c10834&quot;&gt;main/guides/e2e-testing-with-playwright.md&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/6b2a5c99cf7758901051888d3ecf737edaab8a17&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>9aa35a02d96dc97d13c537c0dfe8a74f9f6443a0</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/9aa35a02d96dc97d13c537c0dfe8a74f9f6443a0" rel="alternate" type="text/html"/>
-<updated>2026-11-24T13:41:23.000Z</updated>
-<title>[i18n] Add Bengali translation for developers/23-architecture/11-browser-php-worker-threads.md (#4728)</title>
+<id>d7e89f0a396314bf90be415cb273cefc149f9dc8</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/d7e89f0a396314bf90be415cb273cefc149f9dc8" rel="alternate" type="text/html"/>
+<updated>2026-11-25T13:05:01.000Z</updated>
+<title>[php-wasm] Confine request paths to the document root and normalize before PHP dispatch (#4612)</title>
 <content type="html">&lt;p&gt;&lt;em&gt;Changed files not available - parent commit outside fetch depth&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/9aa35a02d96dc97d13c537c0dfe8a74f9f6443a0&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/d7e89f0a396314bf90be415cb273cefc149f9dc8&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
