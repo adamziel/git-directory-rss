@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Git commits under packages/docs/site/docs</title>
-<updated>2026-12-04T12:54:01.093Z</updated>
+<updated>2026-12-05T05:57:17.690Z</updated>
 <entry>
 <id>15165f66a90c7ff5e6b2f71c579fcb0472239e93</id>
 <link href="https://github.com/wordpress/wordpress-playground/commit/15165f66a90c7ff5e6b2f71c579fcb0472239e93" rel="alternate" type="text/html"/>
@@ -492,11 +492,11 @@
 &lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/a8e80dffa548d7ebe151867dbe3ecc7bd29d6b73&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-<id>d7e89f0a396314bf90be415cb273cefc149f9dc8</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/d7e89f0a396314bf90be415cb273cefc149f9dc8" rel="alternate" type="text/html"/>
-<updated>2026-11-25T13:05:01.000Z</updated>
-<title>[php-wasm] Confine request paths to the document root and normalize before PHP dispatch (#4612)</title>
+<id>2354832be418e51618b1e4bb9ee2f3932fecb999</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/2354832be418e51618b1e4bb9ee2f3932fecb999" rel="alternate" type="text/html"/>
+<updated>2026-11-25T13:09:16.000Z</updated>
+<title>[CLI] Validate WordPress versions and harden download cache keys (#4606)</title>
 <content type="html">&lt;p&gt;&lt;em&gt;Changed files not available - parent commit outside fetch depth&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/d7e89f0a396314bf90be415cb273cefc149f9dc8&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/2354832be418e51618b1e4bb9ee2f3932fecb999&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
