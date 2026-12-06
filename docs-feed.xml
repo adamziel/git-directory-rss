@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Git commits under packages/docs/site/docs</title>
-<updated>2026-12-05T05:57:17.690Z</updated>
+<updated>2026-12-06T05:44:45.116Z</updated>
+<entry>
+<id>6afafe381acb59262249a8ddef5b186e5b3d08ce</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/6afafe381acb59262249a8ddef5b186e5b3d08ce" rel="alternate" type="text/html"/>
+<updated>2026-12-05T17:21:51.000Z</updated>
+<title>[i18n] Translate the Quick Start Guide for Developers page into Hindi (#4850)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/6afafe381acb59262249a8ddef5b186e5b3d08ce#diff-d3d4e59bae8ffd4aa654e729787f0c72bfa2ee0705782897f3e4ef5c7d63382c&quot;&gt;developers/03-build-an-app/01-index.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/6afafe381acb59262249a8ddef5b186e5b3d08ce&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>15165f66a90c7ff5e6b2f71c579fcb0472239e93</id>
 <link href="https://github.com/wordpress/wordpress-playground/commit/15165f66a90c7ff5e6b2f71c579fcb0472239e93" rel="alternate" type="text/html"/>
@@ -481,22 +492,11 @@
 &lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/c45ca9118acdbf29b8463c67971b0761e9723860&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-<id>a8e80dffa548d7ebe151867dbe3ecc7bd29d6b73</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/a8e80dffa548d7ebe151867dbe3ecc7bd29d6b73" rel="alternate" type="text/html"/>
-<updated>2026-11-25T13:28:52.000Z</updated>
-<title>[CLI] Keep Codespaces ports private unless --codespaces-public-port is set (#4610)</title>
-<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/a8e80dffa548d7ebe151867dbe3ecc7bd29d6b73#diff-abc62fbbcc42cc9e9d9a3ab207577740321f0623caeb11a906e25bdd7db05841&quot;&gt;developers/05-local-development/04-wp-playground-cli.md&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/a8e80dffa548d7ebe151867dbe3ecc7bd29d6b73&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>2354832be418e51618b1e4bb9ee2f3932fecb999</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/2354832be418e51618b1e4bb9ee2f3932fecb999" rel="alternate" type="text/html"/>
-<updated>2026-11-25T13:09:16.000Z</updated>
-<title>[CLI] Validate WordPress versions and harden download cache keys (#4606)</title>
+<id>b7e5dfab37085c0e0c2596142fa8fe8066720641</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/b7e5dfab37085c0e0c2596142fa8fe8066720641" rel="alternate" type="text/html"/>
+<updated>2026-11-25T14:22:43.000Z</updated>
+<title>[i18n] Translate the Blueprints Getting started page into Hindi (#4741)</title>
 <content type="html">&lt;p&gt;&lt;em&gt;Changed files not available - parent commit outside fetch depth&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/2354832be418e51618b1e4bb9ee2f3932fecb999&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/b7e5dfab37085c0e0c2596142fa8fe8066720641&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
