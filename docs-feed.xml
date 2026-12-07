@@ -1,7 +1,62 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Git commits under packages/docs/site/docs</title>
-<updated>2026-12-06T05:44:45.116Z</updated>
+<updated>2026-12-07T06:06:15.884Z</updated>
+<entry>
+<id>678433b4fcd01d1ffb0dfea485233617b5fb1cd2</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/678433b4fcd01d1ffb0dfea485233617b5fb1cd2" rel="alternate" type="text/html"/>
+<updated>2026-12-06T21:48:44.000Z</updated>
+<title>[i18n] Translate the Loading PHP extensions page into Hindi (#4871)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/678433b4fcd01d1ffb0dfea485233617b5fb1cd2#diff-5ed0f4e6106ede0030b5e0e46504b90e29e7b2b2c4f3a453f5bba6339cb7c334&quot;&gt;developers/06-apis/javascript-api/07-php-extensions.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/678433b4fcd01d1ffb0dfea485233617b5fb1cd2&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>b01fb6f6ecaa8695158a874e4dc6d5cd61f5652b</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/b01fb6f6ecaa8695158a874e4dc6d5cd61f5652b" rel="alternate" type="text/html"/>
+<updated>2026-12-06T21:32:47.000Z</updated>
+<title>[i18n] Translate the Architecture Cross-process communication page into Hindi (#4869)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/b01fb6f6ecaa8695158a874e4dc6d5cd61f5652b#diff-b971e6d3fa7dba529617fa9f9ef2daff11db4be6fb0793e166f7f78488496972&quot;&gt;developers/23-architecture/14-browser-cross-process-communication.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/b01fb6f6ecaa8695158a874e4dc6d5cd61f5652b&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>f183de2b406dd65a9338871bcf9228bd28513eaf</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/f183de2b406dd65a9338871bcf9228bd28513eaf" rel="alternate" type="text/html"/>
+<updated>2026-12-06T21:31:20.000Z</updated>
+<title>[i18n] Translate the Playground API Client page into Hindi (#4836)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/f183de2b406dd65a9338871bcf9228bd28513eaf#diff-5f5b4e4f3fe4b3090f5d3edc2f6b6dfb2036cef2009de955189d287dd2c531d0&quot;&gt;developers/06-apis/javascript-api/03-playground-api-client.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/f183de2b406dd65a9338871bcf9228bd28513eaf&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>8adbdf82c92459bf93c9c0308f5ec4a688c46a7b</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/8adbdf82c92459bf93c9c0308f5ec4a688c46a7b" rel="alternate" type="text/html"/>
+<updated>2026-12-06T21:29:27.000Z</updated>
+<title>[i18n] Translate the Architecture PHP Worker Threads page into Hindi (#4847)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/8adbdf82c92459bf93c9c0308f5ec4a688c46a7b#diff-ebcf72d5bf1d81ed2123fdfdc974b6c94497c20ccc69825191d6c825f547d9f5&quot;&gt;developers/23-architecture/11-browser-php-worker-threads.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/8adbdf82c92459bf93c9c0308f5ec4a688c46a7b&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>d43594319774197901855643e09ed3983b1ca9c7</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/d43594319774197901855643e09ed3983b1ca9c7" rel="alternate" type="text/html"/>
+<updated>2026-12-06T21:28:12.000Z</updated>
+<title>[i18n] Add Bengali translation for main/contributing/github-ui.md (#4812)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/d43594319774197901855643e09ed3983b1ca9c7#diff-8b5d9e507348d6c821eabf0e2cf8ec9471712325532e0801362972190f9fe6cb&quot;&gt;main/contributing/github-ui.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/d43594319774197901855643e09ed3983b1ca9c7&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>6afafe381acb59262249a8ddef5b186e5b3d08ce</id>
 <link href="https://github.com/wordpress/wordpress-playground/commit/6afafe381acb59262249a8ddef5b186e5b3d08ce" rel="alternate" type="text/html"/>
@@ -455,48 +510,11 @@
 &lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/a5b5b6a0a6017890ef788f554474bbfe939557e3&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-<id>4bcde306a0e66aa9df3f6f4b363815b80e7d2aab</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/4bcde306a0e66aa9df3f6f4b363815b80e7d2aab" rel="alternate" type="text/html"/>
-<updated>2026-11-25T15:49:38.000Z</updated>
-<title>[i18n] Updating Portuguese translations for UI related changes (#4117)</title>
-<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4bcde306a0e66aa9df3f6f4b363815b80e7d2aab#diff-d2e7aa9e7c70d072f2361ce263bb836ed00d7fb80020129cf1be36c303a250a8&quot;&gt;blueprints/02-using-blueprints.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4bcde306a0e66aa9df3f6f4b363815b80e7d2aab#diff-70d09fd00bd332186a91f1cbf9032b0c9038da26cd54ea4bbe2fdd79c078e989&quot;&gt;blueprints/06-bundles.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4bcde306a0e66aa9df3f6f4b363815b80e7d2aab#diff-7cbcd2c8ad1c4bb1232b2a6d9e5a73838496983845a7e0c163bfd5fa89a9ae3a&quot;&gt;blueprints/tutorial/02-how-to-load-run-blueprints.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4bcde306a0e66aa9df3f6f4b363815b80e7d2aab#diff-a2e0b128c9dea95750f010dd5a1cfe81a35b8cf11ede0632a61e955c651c51a2&quot;&gt;developers/06-apis/query-api/01-index.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4bcde306a0e66aa9df3f6f4b363815b80e7d2aab#diff-d98122d016ecc08792994ee1e81bd0726e7f6e8f59cdec48eefa0f64287bdb14&quot;&gt;main/quick-start-guide.md&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4bcde306a0e66aa9df3f6f4b363815b80e7d2aab&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>29f51c96d0479b1f1e39fc5ae16efcd94ed3f9a7</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/29f51c96d0479b1f1e39fc5ae16efcd94ed3f9a7" rel="alternate" type="text/html"/>
-<updated>2026-11-25T14:31:45.000Z</updated>
-<title>[i18n] Translate the PR Preview guide into Hindi (#4746)</title>
-<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/29f51c96d0479b1f1e39fc5ae16efcd94ed3f9a7#diff-c4be89036a96fb025acd5f748febee08f26509ed294e9340a55c9e535bde8e38&quot;&gt;main/guides/github-action-pr-preview.md&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/29f51c96d0479b1f1e39fc5ae16efcd94ed3f9a7&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>c45ca9118acdbf29b8463c67971b0761e9723860</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/c45ca9118acdbf29b8463c67971b0761e9723860" rel="alternate" type="text/html"/>
-<updated>2026-11-25T14:31:08.000Z</updated>
-<title>[i18n] Translate the Agent Skill guide into Hindi (#4743)</title>
-<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/c45ca9118acdbf29b8463c67971b0761e9723860#diff-3bd08cabed1793f994a9f65b75578f4c5029bbc11a8a50d7c71a35a368338a55&quot;&gt;main/guides/agent-skill-wp-playground.md&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/c45ca9118acdbf29b8463c67971b0761e9723860&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>b7e5dfab37085c0e0c2596142fa8fe8066720641</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/b7e5dfab37085c0e0c2596142fa8fe8066720641" rel="alternate" type="text/html"/>
-<updated>2026-11-25T14:22:43.000Z</updated>
-<title>[i18n] Translate the Blueprints Getting started page into Hindi (#4741)</title>
+<id>87dfb3dc107b3673b7e9e855f85aa8294083a788</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/87dfb3dc107b3673b7e9e855f85aa8294083a788" rel="alternate" type="text/html"/>
+<updated>2026-11-26T13:36:03.000Z</updated>
+<title>[CLI] Throw a clear error when no WordPress beta or RC is offered (#4395)</title>
 <content type="html">&lt;p&gt;&lt;em&gt;Changed files not available - parent commit outside fetch depth&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/b7e5dfab37085c0e0c2596142fa8fe8066720641&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/87dfb3dc107b3673b7e9e855f85aa8294083a788&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
