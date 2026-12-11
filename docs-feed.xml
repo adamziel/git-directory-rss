@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Git commits under packages/docs/site/docs</title>
-<updated>2026-12-10T12:54:36.357Z</updated>
+<updated>2026-12-11T13:36:17.467Z</updated>
 <entry>
 <id>72ce2b59f00a1b627f94652f7d8a570999907501</id>
 <link href="https://github.com/wordpress/wordpress-playground/commit/72ce2b59f00a1b627f94652f7d8a570999907501" rel="alternate" type="text/html"/>
@@ -400,11 +400,11 @@
 &lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/3e89895e9fc619c06674d1c61a2a49073cda0253&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-<id>75d3bf1e43a1bf56c694083ce7852b9f5c8ce56a</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/75d3bf1e43a1bf56c694083ce7852b9f5c8ce56a" rel="alternate" type="text/html"/>
-<updated>2026-12-01T11:00:31.000Z</updated>
-<title>[i18n] Translate the Architecture WebAssembly PHP page into Hindi (#4803)</title>
+<id>ee088b92d3c2b2db8a88bac2bf1b8df094b48be1</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/ee088b92d3c2b2db8a88bac2bf1b8df094b48be1" rel="alternate" type="text/html"/>
+<updated>2026-12-01T15:35:00.000Z</updated>
+<title>Recompile WordPress major and beta versions</title>
 <content type="html">&lt;p&gt;&lt;em&gt;Changed files not available - parent commit outside fetch depth&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/75d3bf1e43a1bf56c694083ce7852b9f5c8ce56a&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/ee088b92d3c2b2db8a88bac2bf1b8df094b48be1&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
