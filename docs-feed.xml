@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Git commits under packages/docs/site/docs</title>
-<updated>2026-12-16T10:58:15.969Z</updated>
+<updated>2026-12-17T04:37:13.420Z</updated>
+<entry>
+<id>313ac93ed436c5df558463522e5cf98b21de7aea</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/313ac93ed436c5df558463522e5cf98b21de7aea" rel="alternate" type="text/html"/>
+<updated>2026-12-16T11:34:59.000Z</updated>
+<title>Clarify how to configure Playground with a URL (#4965)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/313ac93ed436c5df558463522e5cf98b21de7aea#diff-a2e0b128c9dea95750f010dd5a1cfe81a35b8cf11ede0632a61e955c651c51a2&quot;&gt;developers/06-apis/query-api/01-index.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/313ac93ed436c5df558463522e5cf98b21de7aea&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>88bf0a099b832a1da0717e3edc0bcbe2efb1f526</id>
 <link href="https://github.com/wordpress/wordpress-playground/commit/88bf0a099b832a1da0717e3edc0bcbe2efb1f526" rel="alternate" type="text/html"/>
@@ -181,22 +192,11 @@
 &lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/0daee29d6cf1579806fc4c356c34a748aa35c324&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-<id>01fe2b15157f31b4c81edca28f82f77fc03d3a33</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/01fe2b15157f31b4c81edca28f82f77fc03d3a33" rel="alternate" type="text/html"/>
-<updated>2026-12-08T08:06:15.000Z</updated>
-<title>[i18n] Translate the Architecture Bundling WordPress for the browser page into Hindi (#4879)</title>
-<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/01fe2b15157f31b4c81edca28f82f77fc03d3a33#diff-a378c15142c1fd4903f87332b2f0efe61c8c4b7d51a92b98770ea212a6b3155b&quot;&gt;developers/23-architecture/17-browser-wordpress.md&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/01fe2b15157f31b4c81edca28f82f77fc03d3a33&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>b9b3517bbe43e8803511b36973914df3ea6d499a</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/b9b3517bbe43e8803511b36973914df3ea6d499a" rel="alternate" type="text/html"/>
-<updated>2026-12-08T08:04:20.000Z</updated>
-<title>[i18n] Translate the Architecture WordPress support page into Hindi (#4877)</title>
+<id>f70371f1e4a01647ba39c48ec1bc55e292bec0d7</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/f70371f1e4a01647ba39c48ec1bc55e292bec0d7" rel="alternate" type="text/html"/>
+<updated>2026-12-08T10:30:29.000Z</updated>
+<title>[i18n] Add Marathi translation for the Quick Start Guide for Developers page (#4889)</title>
 <content type="html">&lt;p&gt;&lt;em&gt;Changed files not available - parent commit outside fetch depth&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/b9b3517bbe43e8803511b36973914df3ea6d499a&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/f70371f1e4a01647ba39c48ec1bc55e292bec0d7&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
