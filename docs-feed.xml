@@ -1,7 +1,22 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Git commits under packages/docs/site/docs</title>
-<updated>2026-12-17T04:37:13.420Z</updated>
+<updated>2026-12-18T03:53:34.782Z</updated>
+<entry>
+<id>4166a45b9a4c13832039a5ee4e9e555a9615112e</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/4166a45b9a4c13832039a5ee4e9e555a9615112e" rel="alternate" type="text/html"/>
+<updated>2026-12-17T17:49:08.000Z</updated>
+<title>[Docs] Fix Blueprint examples and translated links, and document the Nx built-script executor (#4972)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4166a45b9a4c13832039a5ee4e9e555a9615112e#diff-9cffadbed8633b3958a1b394e5c2663137e6bfda4f919678471dcd42acbc2670&quot;&gt;blueprints/03-data-format.md&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4166a45b9a4c13832039a5ee4e9e555a9615112e#diff-00768c47e713bf84058ad2b409ea6d95e90e61c5945e6403378a70b8c6a63166&quot;&gt;blueprints/08-examples.md&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4166a45b9a4c13832039a5ee4e9e555a9615112e#diff-a41bd28d8464224562a0461e36a602dadd52ecc1542d2748860c5324426b5954&quot;&gt;blueprints/tutorial/03-build-your-first-blueprint.md&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4166a45b9a4c13832039a5ee4e9e555a9615112e#diff-abc62fbbcc42cc9e9d9a3ab207577740321f0623caeb11a906e25bdd7db05841&quot;&gt;developers/05-local-development/04-wp-playground-cli.md&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4166a45b9a4c13832039a5ee4e9e555a9615112e#diff-2a115c2b124baec5f5b4a5343fb5699bfc1d1a5616ba858ce3a401075eb41176&quot;&gt;main/guides/providing-content-for-your-demo.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4166a45b9a4c13832039a5ee4e9e555a9615112e&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>313ac93ed436c5df558463522e5cf98b21de7aea</id>
 <link href="https://github.com/wordpress/wordpress-playground/commit/313ac93ed436c5df558463522e5cf98b21de7aea" rel="alternate" type="text/html"/>
@@ -192,11 +207,11 @@
 &lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/0daee29d6cf1579806fc4c356c34a748aa35c324&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-<id>f70371f1e4a01647ba39c48ec1bc55e292bec0d7</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/f70371f1e4a01647ba39c48ec1bc55e292bec0d7" rel="alternate" type="text/html"/>
-<updated>2026-12-08T10:30:29.000Z</updated>
-<title>[i18n] Add Marathi translation for the Quick Start Guide for Developers page (#4889)</title>
+<id>5d182cd44fd8f6904c41d9c0925333fd243b2026</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/5d182cd44fd8f6904c41d9c0925333fd243b2026" rel="alternate" type="text/html"/>
+<updated>2026-12-08T12:24:36.000Z</updated>
+<title>[i18n] Add Marathi translation for the Debugging with Xdebug in WordPress Playground page (#4891)</title>
 <content type="html">&lt;p&gt;&lt;em&gt;Changed files not available - parent commit outside fetch depth&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/f70371f1e4a01647ba39c48ec1bc55e292bec0d7&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/5d182cd44fd8f6904c41d9c0925333fd243b2026&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
