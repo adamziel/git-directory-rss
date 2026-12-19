@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Git commits under packages/docs/site/docs</title>
-<updated>2026-12-18T03:53:34.782Z</updated>
+<updated>2026-12-19T03:48:54.278Z</updated>
 <entry>
 <id>4166a45b9a4c13832039a5ee4e9e555a9615112e</id>
 <link href="https://github.com/wordpress/wordpress-playground/commit/4166a45b9a4c13832039a5ee4e9e555a9615112e" rel="alternate" type="text/html"/>
@@ -207,11 +207,11 @@
 &lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/0daee29d6cf1579806fc4c356c34a748aa35c324&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-<id>5d182cd44fd8f6904c41d9c0925333fd243b2026</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/5d182cd44fd8f6904c41d9c0925333fd243b2026" rel="alternate" type="text/html"/>
-<updated>2026-12-08T12:24:36.000Z</updated>
-<title>[i18n] Add Marathi translation for the Debugging with Xdebug in WordPress Playground page (#4891)</title>
+<id>0d75b2377cb8a520649e3adbca2be7282a64a331</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/0d75b2377cb8a520649e3adbca2be7282a64a331" rel="alternate" type="text/html"/>
+<updated>2026-12-08T12:30:34.000Z</updated>
+<title>[i18n] Add Marathi translation for the Limitations page (#4894)</title>
 <content type="html">&lt;p&gt;&lt;em&gt;Changed files not available - parent commit outside fetch depth&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/5d182cd44fd8f6904c41d9c0925333fd243b2026&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/0d75b2377cb8a520649e3adbca2be7282a64a331&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
