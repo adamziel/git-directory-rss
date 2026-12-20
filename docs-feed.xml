@@ -1,7 +1,19 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Git commits under packages/docs/site/docs</title>
-<updated>2026-12-19T03:48:54.278Z</updated>
+<updated>2026-12-20T03:36:27.522Z</updated>
+<entry>
+<id>81634b70ac8f23df6ece17292bfbf37fe6a2dbb9</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/81634b70ac8f23df6ece17292bfbf37fe6a2dbb9" rel="alternate" type="text/html"/>
+<updated>2026-12-19T21:05:13.000Z</updated>
+<title>[Docs] Sync three Hindi pages with English and the glossary, fix two English claims (#4989)</title>
+<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/81634b70ac8f23df6ece17292bfbf37fe6a2dbb9#diff-9cffadbed8633b3958a1b394e5c2663137e6bfda4f919678471dcd42acbc2670&quot;&gt;blueprints/03-data-format.md&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/81634b70ac8f23df6ece17292bfbf37fe6a2dbb9#diff-4126a19306fbb861b01bf99c43bf92ceaca6c9f87599717c49e72a8d47e9069c&quot;&gt;main/intro.md&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/81634b70ac8f23df6ece17292bfbf37fe6a2dbb9&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>4166a45b9a4c13832039a5ee4e9e555a9615112e</id>
 <link href="https://github.com/wordpress/wordpress-playground/commit/4166a45b9a4c13832039a5ee4e9e555a9615112e" rel="alternate" type="text/html"/>
@@ -207,11 +219,11 @@
 &lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/0daee29d6cf1579806fc4c356c34a748aa35c324&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-<id>0d75b2377cb8a520649e3adbca2be7282a64a331</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/0d75b2377cb8a520649e3adbca2be7282a64a331" rel="alternate" type="text/html"/>
-<updated>2026-12-08T12:30:34.000Z</updated>
-<title>[i18n] Add Marathi translation for the Limitations page (#4894)</title>
+<id>4199fc329e52c8e51aacb39f53e92c4c040f09ab</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/4199fc329e52c8e51aacb39f53e92c4c040f09ab" rel="alternate" type="text/html"/>
+<updated>2026-12-08T14:00:43.000Z</updated>
+<title>[i18n] Add Marathi translation for the Coding principles page (#4899)</title>
 <content type="html">&lt;p&gt;&lt;em&gt;Changed files not available - parent commit outside fetch depth&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/0d75b2377cb8a520649e3adbca2be7282a64a331&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4199fc329e52c8e51aacb39f53e92c4c040f09ab&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
