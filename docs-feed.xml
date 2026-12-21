@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Git commits under packages/docs/site/docs</title>
-<updated>2026-12-20T03:36:27.522Z</updated>
+<updated>2026-12-21T03:54:46.016Z</updated>
 <entry>
 <id>81634b70ac8f23df6ece17292bfbf37fe6a2dbb9</id>
 <link href="https://github.com/wordpress/wordpress-playground/commit/81634b70ac8f23df6ece17292bfbf37fe6a2dbb9" rel="alternate" type="text/html"/>
@@ -219,11 +219,11 @@
 &lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/0daee29d6cf1579806fc4c356c34a748aa35c324&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-<id>4199fc329e52c8e51aacb39f53e92c4c040f09ab</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/4199fc329e52c8e51aacb39f53e92c4c040f09ab" rel="alternate" type="text/html"/>
-<updated>2026-12-08T14:00:43.000Z</updated>
-<title>[i18n] Add Marathi translation for the Coding principles page (#4899)</title>
+<id>421536cf8ee1d785193a716da267b0bfd990e22e</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/421536cf8ee1d785193a716da267b0bfd990e22e" rel="alternate" type="text/html"/>
+<updated>2026-12-08T14:06:40.000Z</updated>
+<title>[i18n] Add Marathi translation for the Contributions to translations page (#4905)</title>
 <content type="html">&lt;p&gt;&lt;em&gt;Changed files not available - parent commit outside fetch depth&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/4199fc329e52c8e51aacb39f53e92c4c040f09ab&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/421536cf8ee1d785193a716da267b0bfd990e22e&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
