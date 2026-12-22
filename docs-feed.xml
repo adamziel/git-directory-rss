@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Git commits under packages/docs/site/docs</title>
-<updated>2026-12-21T03:54:46.016Z</updated>
+<updated>2026-12-22T05:29:48.594Z</updated>
 <entry>
 <id>81634b70ac8f23df6ece17292bfbf37fe6a2dbb9</id>
 <link href="https://github.com/wordpress/wordpress-playground/commit/81634b70ac8f23df6ece17292bfbf37fe6a2dbb9" rel="alternate" type="text/html"/>
@@ -212,18 +212,7 @@
 <link href="https://github.com/wordpress/wordpress-playground/commit/0daee29d6cf1579806fc4c356c34a748aa35c324" rel="alternate" type="text/html"/>
 <updated>2026-12-08T14:36:04.000Z</updated>
 <title>[i18n] Add Marathi translation for the WordCamp Contributor Day page (#4900)</title>
-<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/0daee29d6cf1579806fc4c356c34a748aa35c324#diff-913b29f73b37f3f5faf92ccaf2e82c031450948f9499a94646e552098d3fdfb8&quot;&gt;main/contributing/contributor-day.md&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/0daee29d6cf1579806fc4c356c34a748aa35c324&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>421536cf8ee1d785193a716da267b0bfd990e22e</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/421536cf8ee1d785193a716da267b0bfd990e22e" rel="alternate" type="text/html"/>
-<updated>2026-12-08T14:06:40.000Z</updated>
-<title>[i18n] Add Marathi translation for the Contributions to translations page (#4905)</title>
 <content type="html">&lt;p&gt;&lt;em&gt;Changed files not available - parent commit outside fetch depth&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/421536cf8ee1d785193a716da267b0bfd990e22e&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/0daee29d6cf1579806fc4c356c34a748aa35c324&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
