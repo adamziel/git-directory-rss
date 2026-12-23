@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Git commits under packages/docs/site/docs</title>
-<updated>2026-12-22T05:29:48.594Z</updated>
+<updated>2026-12-23T04:44:38.401Z</updated>
 <entry>
 <id>81634b70ac8f23df6ece17292bfbf37fe6a2dbb9</id>
 <link href="https://github.com/wordpress/wordpress-playground/commit/81634b70ac8f23df6ece17292bfbf37fe6a2dbb9" rel="alternate" type="text/html"/>
@@ -155,64 +155,11 @@
 &lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/07329e2851885d62de6bdde430aa42cb926059e9&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-<id>524ee635aa4352b0796f83cad13785ad83d28073</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/524ee635aa4352b0796f83cad13785ad83d28073" rel="alternate" type="text/html"/>
-<updated>2026-12-08T17:42:15.000Z</updated>
-<title>Fixes a typo on the Contributor Badge page: &quot;bellow&quot; → &quot;below&quot;. (#4827)</title>
-<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/524ee635aa4352b0796f83cad13785ad83d28073#diff-ee7b814e34bb937946a54ec521eda5d8ccc0a8cc467b4331a3011f9e3cdcc09f&quot;&gt;main/contributing/contributor-badge.md&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/524ee635aa4352b0796f83cad13785ad83d28073&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>7e12bd9262d99c7adb4a72b14932f500dbeacd92</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92" rel="alternate" type="text/html"/>
-<updated>2026-12-08T17:41:45.000Z</updated>
-<title>Docs: Fill missing English titles and localize page descriptions (#4834)</title>
-<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-6b04f1593393085180f3963760a741a9a84b0b2c3ab11a39a9bcf07cb107aae0&quot;&gt;blueprints/04-resources.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-963575fa7671f6bb3c30b9c94479b7b91e7c39e3329d3793513d34860d8a1869&quot;&gt;blueprints/05-steps-shorthands.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-f336e7901f9016796a9cd8cf6782bb14ffe06378354ca1668f53537e98e1df3a&quot;&gt;blueprints/05-steps.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-dd8a93b4b5fa494476589d955f39de4d0d3b10fecdbba7c220630db593b5db26&quot;&gt;developers/05-local-development/01-wp-now.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-42aa349631775ba8dac2236ede7ee84b43713757756e3f54dfdb3043c3afb414&quot;&gt;developers/05-local-development/02-vscode-extension.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-abc62fbbcc42cc9e9d9a3ab207577740321f0623caeb11a906e25bdd7db05841&quot;&gt;developers/05-local-development/04-wp-playground-cli.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-0dfd5bb23735a8d24f9b456c74c6b7d2d500acdb243a09d5027ddcd9413d1e3a&quot;&gt;developers/05-local-development/intro.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-f03be93b146dbb91e11ad31990acdcbf5835924e196ddfee4176c60cbaf05525&quot;&gt;developers/06-apis/01-index.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-0095dd64399cc6f8a1eea50cc143d22a6758996046f283d03823f3c0dd636bcd&quot;&gt;developers/06-apis/javascript-api/01-index.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-cd384056f1702c2e9e3d6aab22fd4f104ff524b098d6735811075db754c634da&quot;&gt;developers/06-apis/javascript-api/02-index-html-vs-remote-html.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-5f5b4e4f3fe4b3090f5d3edc2f6b6dfb2036cef2009de955189d287dd2c531d0&quot;&gt;developers/06-apis/javascript-api/03-playground-api-client.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-0d06f0ffac77caa95490442e87c92793f1c9390e4a76d55b886542895584c3a6&quot;&gt;developers/06-apis/javascript-api/04-blueprint-json-in-api-client.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-21afe2ce10d36054666313a992d61b41815d3bfea6ac8fb6cb0d4457aea6b899&quot;&gt;developers/06-apis/javascript-api/05-blueprint-functions-in-api-client.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-a2e0b128c9dea95750f010dd5a1cfe81a35b8cf11ede0632a61e955c651c51a2&quot;&gt;developers/06-apis/query-api/01-index.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-ccfbf01f83670cc4edb7ce4132d125c8394ac942f9fa7506a4994bb14a01bca8&quot;&gt;developers/23-architecture/01-index.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-15f617a682fb7b8571e2da1cc2801ce9d3ce7ef04a1e46ff04e81235c9a5e7b1&quot;&gt;developers/23-architecture/02-wasm-php-overview.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-9574f506f748ff986f34074267a14525519281b876013abc1d5d416f8f2b9f93&quot;&gt;developers/23-architecture/03-wasm-php-compiling.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-d70b94dd4f498142b636028233023bb08a7ccbdb8dc75f39db9f0335469907f2&quot;&gt;developers/23-architecture/04-wasm-php-javascript-module.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-97c832696a6a6b87587629a4879cf406a3090b58be3c984970643171f87b488c&quot;&gt;developers/23-architecture/05-wasm-php-filesystem.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-2eadb319c06d1309e4f24ea7f9ddae7e0f1ce1615236bf5ef451f09028ef1684&quot;&gt;developers/23-architecture/08-browser-concepts.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-7ab19bfb5b29d6c4213d90d60a945f73664a41885227d59100c03cbbc8606b3f&quot;&gt;developers/23-architecture/09-browser-tab-orchestrates-execution.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-333a868d6caac09a82a05133c664b86fe07d880d8029adfa923b3eb8391f8a54&quot;&gt;developers/23-architecture/10-browser-iframe-rendering.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-ebcf72d5bf1d81ed2123fdfdc974b6c94497c20ccc69825191d6c825f547d9f5&quot;&gt;developers/23-architecture/11-browser-php-worker-threads.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-5f509c723859a29e295f7f3316250b8bc7776e94fc931ee34df92e3315c441d5&quot;&gt;developers/23-architecture/12-browser-service-workers.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-cab4fd1597440356efdc19fdc6ceab42f87156307450893c62976dbd58077340&quot;&gt;developers/23-architecture/13-browser-scopes.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-b971e6d3fa7dba529617fa9f9ef2daff11db4be6fb0793e166f7f78488496972&quot;&gt;developers/23-architecture/14-browser-cross-process-communication.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-cdea2824e20ff61a7eaceb36742bf311ad9f6654b0f86d7ee47fbd45f0202efd&quot;&gt;developers/23-architecture/15-wordpress.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-9f304aaf0aad4b756a89e9676ff7941c154d24f89f58377d6872fc8dbf1cadf4&quot;&gt;developers/23-architecture/16-wordpress-database.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-a378c15142c1fd4903f87332b2f0efe61c8c4b7d51a92b98770ea212a6b3155b&quot;&gt;developers/23-architecture/17-browser-wordpress.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-722c8a8a983d94d05fa36a6884b1e41fa618dc64cb3aa0003b8a428b9ff7d930&quot;&gt;developers/23-architecture/18-host-your-own-playground.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-d4658ce696fbb1d7289383171973f2c9cc60804d622b65ef46fd6f8975e2a6be&quot;&gt;developers/24-limitations/01-index.md&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92#diff-fcd51c9e14f81676fc6b7196ddd88737edaeb6f9021511b176ac58f8597e7eaf&quot;&gt;developers/intro-devs.md&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/7e12bd9262d99c7adb4a72b14932f500dbeacd92&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>0daee29d6cf1579806fc4c356c34a748aa35c324</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/0daee29d6cf1579806fc4c356c34a748aa35c324" rel="alternate" type="text/html"/>
-<updated>2026-12-08T14:36:04.000Z</updated>
-<title>[i18n] Add Marathi translation for the WordCamp Contributor Day page (#4900)</title>
+<id>bf208cd98c706bc40fa092aca4d868b3a4b3957f</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/bf208cd98c706bc40fa092aca4d868b3a4b3957f" rel="alternate" type="text/html"/>
+<updated>2026-12-09T10:03:01.000Z</updated>
+<title>Diagnose saved Playground loading and avoid waiting on busy autosave cleanup (#4910)</title>
 <content type="html">&lt;p&gt;&lt;em&gt;Changed files not available - parent commit outside fetch depth&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/0daee29d6cf1579806fc4c356c34a748aa35c324&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/bf208cd98c706bc40fa092aca4d868b3a4b3957f&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
