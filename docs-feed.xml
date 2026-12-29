@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Git commits under packages/docs/site/docs</title>
-<updated>2026-12-28T04:42:49.879Z</updated>
+<updated>2026-12-29T05:53:11.705Z</updated>
 <entry>
 <id>a19e163c64573d05ca8a79020c59ffaa898146f4</id>
 <link href="https://github.com/wordpress/wordpress-playground/commit/a19e163c64573d05ca8a79020c59ffaa898146f4" rel="alternate" type="text/html"/>
@@ -121,22 +121,11 @@
 &lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/aee0dcb298df405c5d6c4a9e93a95af46b8e36c3&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-<id>72ce2b59f00a1b627f94652f7d8a570999907501</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/72ce2b59f00a1b627f94652f7d8a570999907501" rel="alternate" type="text/html"/>
-<updated>2026-12-09T17:59:39.000Z</updated>
-<title>[i18n] Add Bengali translation for main/guides/php-frameworks.md (#4815)</title>
-<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/72ce2b59f00a1b627f94652f7d8a570999907501#diff-de7848e82baca823302df7fec8d5a19c22f018ac361b5981f1f33a788a1ce8fe&quot;&gt;main/guides/php-frameworks.md&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/72ce2b59f00a1b627f94652f7d8a570999907501&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>068ab0ed504856b22be27f5f9f77bca48ed8c01e</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/068ab0ed504856b22be27f5f9f77bca48ed8c01e" rel="alternate" type="text/html"/>
-<updated>2026-12-09T15:40:15.000Z</updated>
-<title>Document isomorphic packages (#3606)</title>
+<id>9c64073488967d7e9c6bb6415659f909a1fa5e93</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/9c64073488967d7e9c6bb6415659f909a1fa5e93" rel="alternate" type="text/html"/>
+<updated>2026-12-09T18:00:04.000Z</updated>
+<title>[i18n] Add Bengali translation for main/guides/programmatic-playground-cli.md (#4913)</title>
 <content type="html">&lt;p&gt;&lt;em&gt;Changed files not available - parent commit outside fetch depth&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/068ab0ed504856b22be27f5f9f77bca48ed8c01e&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/9c64073488967d7e9c6bb6415659f909a1fa5e93&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
