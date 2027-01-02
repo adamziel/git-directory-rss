@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Git commits under packages/docs/site/docs</title>
-<updated>2027-01-01T05:18:05.009Z</updated>
+<updated>2027-01-02T04:48:14.077Z</updated>
 <entry>
 <id>5600b5424ee4651acc7ee42a1ba5b2cbd480ec86</id>
 <link href="https://github.com/wordpress/wordpress-playground/commit/5600b5424ee4651acc7ee42a1ba5b2cbd480ec86" rel="alternate" type="text/html"/>
@@ -85,22 +85,11 @@
 &lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/88bf0a099b832a1da0717e3edc0bcbe2efb1f526&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 <entry>
-<id>b1007b2a0259c75b40d19360c02fc8915e47ba84</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/b1007b2a0259c75b40d19360c02fc8915e47ba84" rel="alternate" type="text/html"/>
-<updated>2026-12-14T11:09:40.000Z</updated>
-<title>Update WordPress Studio links to wordpress.studio (#4942)</title>
-<content type="html">&lt;h3&gt;Changed documentation files&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/b1007b2a0259c75b40d19360c02fc8915e47ba84#diff-00768c47e713bf84058ad2b409ea6d95e90e61c5945e6403378a70b8c6a63166&quot;&gt;blueprints/08-examples.md&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/b1007b2a0259c75b40d19360c02fc8915e47ba84&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>57d556785ee50220beb04cdca62ca10251270c07</id>
-<link href="https://github.com/wordpress/wordpress-playground/commit/57d556785ee50220beb04cdca62ca10251270c07" rel="alternate" type="text/html"/>
-<updated>2026-12-14T11:08:59.000Z</updated>
-<title>[i18n] Add Marathi translation for the demo content guide (#4948)</title>
+<id>53db136156d707ee0beead5d0a7406f096ded403</id>
+<link href="https://github.com/wordpress/wordpress-playground/commit/53db136156d707ee0beead5d0a7406f096ded403" rel="alternate" type="text/html"/>
+<updated>2026-12-14T12:23:43.000Z</updated>
+<title>[i18n] Add Marathi translation for the Playground for Everyone guide (#4946)</title>
 <content type="html">&lt;p&gt;&lt;em&gt;Changed files not available - parent commit outside fetch depth&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/57d556785ee50220beb04cdca62ca10251270c07&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href=&quot;https://github.com/wordpress/wordpress-playground/commit/53db136156d707ee0beead5d0a7406f096ded403&quot;&gt;View commit on GitHub&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
